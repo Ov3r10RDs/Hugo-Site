@@ -292,7 +292,7 @@ h2.text-white {
 	font-size:22px;
 	font-weight: 600;
 }
-.border-top,.border-bottom {
+.cases .border-top,.cases .border-bottom {
 	border-color: #00000033!important;
 }
 a.btn-warning {
