@@ -1,0 +1,3 @@
+[submodule "themes/Bootstrap"]
+	path = themes/Bootstrap
+	url = https://github.com/filipecarneiro/hugo-bootstrap-theme.git

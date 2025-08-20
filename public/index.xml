@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>My New Hugo Site</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>http://localhost:1313/main/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/main/</guid>
+      <description>&lt;!DOCTYPE html&gt;&#xD;&#xA;&lt;html&gt;&#xD;&#xA;&lt;body&gt;&#xD;&#xA;&#x9;&lt;section class=&#34;section-bg-1 mx-auto&#34;&gt;&#xD;&#xA;&#x9;&#x9;&lt;div class=&#34;container&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&lt;div class=&#34;row&#34;&gt;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;div class=&#34;col-md-12 d-flex flex-wrap align-items-center justify-content-center justify-content-md-between&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;h1 class=&#34;text-uppercase text-white&#34;&gt;Инжиниринговая компания &lt;span class=&#34;text-warning&#34;&gt;«ЭНЕРГО ЭФФЕКТ»&lt;/span&gt;&lt;/h1&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;p class=&#34;text-white text-end pt-5&#34;&gt;Проектирование Строительство Эксплуатация&lt;/p&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;/div&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&lt;/div&gt;&#xD;&#xA;&#x9;&#x9;&lt;/div&gt;&#xD;&#xA;&#x9;&lt;/section&gt;&#xD;&#xA;&#x9;&lt;section class=&#34;section-bg-2 p-5 pt-6&#34;&gt;&#xD;&#xA;&#x9;&#x9;&lt;div class=&#34;container&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&lt;div class=&#34;row&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;div class=&#34;col-md-10&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;h2 class=&#34;mb-4&#34;&gt;Динамично развивающаяся компания, зарегистрированная в Краснодарском крае&lt;/h2&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;/div&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&lt;/div&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&lt;div class=&#34;row&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;div class=&#34;col-md-6 custom-1&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;p class=&#34;text-primary ps-5 pt-4&#34;&gt;Компания специализируется на предоставлении комплексных решений в области энергоснабжения и энергоэффективности. В своей работе организация придерживается высоких стандартов качества и стремится к инновационному развитию энергетического сектора региона&lt;/p&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;/div&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;div class=&#34;col-md-6&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;div class=&#34;d-flex justify-content-md-between&#34; style=&#34;padding-top:80px;&#34;&gt;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;p&gt;&lt;b&gt;ООО «Энерго Эффект» зарекомендовала себя как надежный партнер, способный решать сложные технические задачи в сфере энергетики&lt;/b&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

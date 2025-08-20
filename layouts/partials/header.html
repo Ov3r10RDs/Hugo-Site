@@ -1,0 +1,35 @@
+<div class="container">
+	<div class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3 mb-4">
+      	<a href="/" class="d-flex align-items-center col-md-2 mb-2 mb-md-0 text-dark text-decoration-none">
+			{{ $logo := resources.Get "images/logoheader.png" }}
+        	{{ with $logo }}
+            	<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Логотип {{ site.Title }}">
+        	{{ end }}
+      	</a>
+
+	    <ul class="nav col-md-7 mb-2 justify-content-center mb-md-0">
+	    	<li><a href="#" class="nav-link px-2 link-secondary">Главная</a></li>
+	        <li><a href="#" class="nav-link px-2 link-dark">О компании</a></li>
+	        <li><a href="#" class="nav-link px-2 link-dark">Наше руководство</a></li>
+	        <li><a href="#" class="nav-link px-2 link-dark">Реализованные кейсы</a></li>
+	        <li><a href="#" class="nav-link px-2 link-dark">Новости</a></li>
+	        <li><a href="#" class="nav-link px-2 link-dark">Контакты</a></li>
+	    </ul>
+
+	    <div class="col-md-3 d-flex text-end justify-content-end" style="white-space: nowrap;">
+	      	<button type="button" class="btn me-2">
+	      		{{ $langicon := resources.Get "images/lang-icon.png" }}
+	        	{{ with $langicon }}
+	            	<img src="{{ .RelPermalink }}" width="" height="" alt="">
+	        	{{ end }}
+	      	</button>
+	        <a href="tel:8 (862) 555-12-25" class="btn btn-primary">
+	        	{{ $phoneicon := resources.Get "images/phone-icon.png" }}
+	        	{{ with $phoneicon }}
+	            	<img src="{{ .RelPermalink }}" width="18" height="18" alt="">
+	        	{{ end }}
+	        	8 (862) 555-12-25 
+			</a>
+	    </div>
+	</div>
+</div>

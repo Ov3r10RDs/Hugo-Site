@@ -1,0 +1,21 @@
+<div class="py-5 bg-dark">
+    <div class="container">
+        <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between ">
+            <a href="/" class="d-flex align-items-center col-md-2 mb-2 mb-md-0 text-dark text-decoration-none">
+                {{ $logo := resources.Get "images/logoheader.png" }}
+                {{ with $logo }}
+                    <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Логотип {{ site.Title }}">
+                {{ end }}
+            </a>
+
+            <ul class="nav col-md-8 mb-2 justify-content-end mb-md-0">
+                <li><a href="#" class="nav-link px-2 text-white">Главная</a></li>
+                <li><a href="#" class="nav-link px-2 text-white">О компании</a></li>
+                <li><a href="#" class="nav-link px-2 text-white">Наше руководство</a></li>
+                <li><a href="#" class="nav-link px-2 text-white">Реализованные кейсы</a></li>
+                <li><a href="#" class="nav-link px-2 text-white">Новости</a></li>
+                <li><a href="#" class="nav-link px-2 text-white">Контакты</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
